@@ -102,8 +102,8 @@ async function Combat(combattant1 = agent_3, combattant2 = tentassin){
         }
 
         //  Mise à jour des fiches de stats affichées à l'écran 
-        texte_tentassin.innerHTML= "Vie : "+combattant2.pdv+", <br>Tir: 4 dégats, <br>Bombe: 6 dégats, <br>Lèche: 2 dégats,<br>Précision: 0.5"
-        texte_agent_3.innerHTML = "Vie : "+combattant1.pdv+", <br>Tir: 3 dégats, <br>Bombe: 5 dégats, <br>Salmioche: 4 dégats,<br>Précision: 0.5"
+        texte_tentassin.innerHTML= "Vie : "+combattant2.pdv+", <br>Tir: 4 dégâts, <br>Bombe: 6 dégâts, <br>Lèche: 2 dégâts,<br>Précision: 0.5"
+        texte_agent_3.innerHTML = "Vie : "+combattant1.pdv+", <br>Tir: 3 dégâts, <br>Bombe: 5 dégâts, <br>Salmioche: 4 dégâts,<br>Précision: 0.5"
 
         //  Texte qui raconte ce qui se passe pendant ce tour 
         if (touche){
