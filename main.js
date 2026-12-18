@@ -142,10 +142,10 @@ async function Combat(combattant1 = agent_3, combattant2 = tentassin){
     // Fin du combat : on annonce le gagnant
     // Celui qui a encore des points de vie a gagné.
     if (combattant1.pdv>0){
-        texte_combat.innerHTML= combattant1.nom+" a gagné en " + tour - 1 +" tours!"
+        texte_combat.innerHTML= combattant1.nom+" a gagné en " + (tour - 1) +" tours!"
     }
     else{
-         texte_combat.innerHTML= combattant2.nom+" a gagné en " + tour - 1 +" tours!"
+         texte_combat.innerHTML= combattant2.nom+" a gagné en " + (tour - 1) +" tours!"
     }
 }
 
