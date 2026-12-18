@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Chaussures</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body id="body_accueil">
+        <header>
+            <div class="menu">
+                <button class="fermer" onclick="ferme_menu()"> X </button>
+                <a href="index.html">Acceuil</a>
+                <a href="mode_de_jeu.html">Mode de jeu</a>
+                <a href="histoire.html">Histoire</a>
+                <a href="personnalisation.html">Personnalisation</a>
+                <a href="combat.html">Combat</a>
+                <a class="bouton_switch_mode">Switch mode</a>
+            </div>
+            <button class="bouton_accueil" onclick="ouvre_menu()">☰ Menu</button>
+            <h1>Casier</h1>
+        </header>
+        <div class="carte-conteneur">
+            <img src="Image/interieur_chaussure.png" alt="interieur_chaussures" class="image_carte">
+
+            <a href="personnalisation.html" class="bouton" style="top:95%; left:7.5%;">
+                <img src="Image/bouton_square.png" alt="bouton_square" class="square">
+            </a>
+
+            <h2 style="top:25%; left:54%; --couleur-ombre: #AB1C09" class="nom_magasin texte-ombre">Crustapied</h2>
+
+            <p style="top:50%; left:54%;" class="texte_magasin">
+                Trouve chaussure à ton pied !<br>
+                De la basket sportive à la sandale improbable, <br>
+                Crustapied propose tout un éventail de chaussures <br>pour parcourir 
+                Cité-Clabousse et le champ de bataille <br>avec style. Comme pour le reste de l'équipement, 
+                chaque <br> paire embarque un bonus qui peut faire la différence <br>en pleine partie.
+            </p>
+
+            <a href="vetements.html" class="bouton" style="top:5.5%; left:8.1%;">
+                <img src="Image/passage_vetement_chaussure.png" alt="bouton vetement" class="square">
+            </a>
+
+            <a href="general.html" class="bouton" style="top:5.2%; left:91.7%;">
+                <img src="Image/passage_general_chaussure.png" alt="bouton general" class="square">
+            </a>
+
+        </div>
+        <script src="main.js"></script>
+    </body>
+</html>

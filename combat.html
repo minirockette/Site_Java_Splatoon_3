@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Combat</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body id="body_accueil">
+
+        <header>
+            <div class="menu">
+                <button class="fermer" onclick="ferme_menu()"> X </button>
+                <a href="index.html">Acceuil</a>
+                <a href="mode_de_jeu.html">Mode de jeu</a>
+                <a href="histoire.html">Histoire</a>
+                <a href="personnalisation.html">Personnalisation</a>
+                <a class="bouton_switch_mode">Switch mode</a>
+            </div>
+            <button class="bouton_accueil" onclick="ouvre_menu()">☰ Menu</button>
+            <h1>Combat</h1>
+        </header>
+
+        <div id="bouton_centre">
+            <button onclick="Combat()">Lancer le combat</button>
+        </div>
+        
+
+        <div id="combat">
+            <div>
+            <h2 class="petit_texte">Agent 3</h2>
+            <img id="img_agent_3" src="Image/image_agent_3.png" alt="image_agent_3">
+            <p class="petit_texte" id="texte_agent_3">
+                Vie : 30, <br>
+                Tir: 3 dégats, <br>
+                Bombe: 5 dégats, <br>
+                Salmioche: 4 dégats, <br>
+                Précision: 0.5, <br>
+            </p>
+            </div>
+
+            <div>
+                <p id="texte_combat" class="petit_texte texte_centre">
+                </p>
+            </div>
+
+            <div>
+                <h2 class="petit_texte">Tentassin</h2>
+                <img id="img_tentassin" src="Image/image_tentassin.png" alt="image_tentassin">
+                <p class="petit_texte" id="texte_tentassin">
+                    Vie : 30, <br>
+                    Tir: 4 dégats, <br>
+                    Bombe: 6 dégats, <br>
+                    Lèche: 2 dégats, <br>
+                    Précision: 0.5, <br>
+                </p>
+            </div>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+</html>

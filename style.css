@@ -1,0 +1,525 @@
+*{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background: linear-gradient(rgba(0, 0, 0, 0.616), rgba(0, 0, 0, 0.582)), url('Image/Fond_encres_bicolore.jpg');
+    background-size: cover;
+}
+
+.body_mode{
+    background: linear-gradient(rgba(0, 0, 0, 0.616), rgba(0, 0, 0, 0.582)), url('Image/Fond_sticker_sombre.jpg');
+    background-size: cover;
+}
+
+.body_histoire{
+    background-image: url('Image/fond_histoire_sombre.jpeg');
+    background-size: cover;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    font-family: "Splatoon3", sans-serif;
+    color: azure;
+    font-size: 80px;
+    text-shadow: 2px 2px 5px rgb(94, 109, 54);
+}
+
+h2{
+    font-family: "Splatoon3_gras", sans-serif;
+    color: white;
+    margin: 40px;
+    font-size: 50px;
+}
+
+p{
+    font-family: "Splatoon3";
+    color: white;
+    margin: 40px;
+    font-size: 45px;
+}
+
+a{
+    font-family: "Splatoon3";
+    color: pink;
+    margin: 20px;
+    font-size: 15px;
+}
+
+span{
+    font-family: "Splatoon3_gras";
+}
+
+#combat{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#img_agent_3 {
+    width: 200px;
+    margin: auto;
+}
+
+#img_tentassin{
+    width: 250px;
+    margin: auto;
+}
+
+.texte_centre{
+    text-align: center;
+}
+
+#bouton_centre{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.bouton_switch_mode{
+    cursor:pointer;
+}
+
+.border{
+    border: 15px solid transparent;
+    border-image: url(Image/Fond_écran.jpg) 30;
+    flex: 1;
+    height: 600px;
+}
+
+.image_taille{
+    width: 500px;
+    height: auto;
+}
+
+.border:hover{
+    opacity: 85%;
+}
+
+.fond_rouge{
+    background-color:#c03e3e ;
+}
+
+.fond_jaune{
+    background-color: #beb013;
+}
+
+.fond_bleu{
+    background-color: #413bba;
+}
+
+img{
+    width: 600px;
+}
+
+.decor-image{
+    position: fixed;
+    pointer-events: none;
+    background-repeat: repeat-y;
+    background-size: 40px auto;
+    z-index: 1000;
+    top: 0;
+    width: 20vw;
+    height: 100vh;
+}
+
+.image-gauche{
+    left: 0;
+    background-image: url(Image/stickers_vertical.png);
+    background-position: top left;
+    animation: defilement-haut 40s linear infinite;
+}
+
+.image-droite{
+    right: 0;
+    background-image:url(Image/stickers_vertical_droite.png);
+    background-position: top right;
+    animation: defilement-bas 40s linear infinite;
+    display: flex;
+    justify-content: end;
+}
+
+.lien_vers_les_pages{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    align-items: stretch;
+}
+
+.lien-image{
+    display: grid;
+    text-decoration: none;
+}
+
+.lien-image ,.texte-sur-image{
+  grid-area: 1 / 1;
+}
+
+.texte-sur-image{
+    z-index: 10;
+    align-self: center;
+    justify-self: center;
+    color: azure;
+    font-size: 40px;
+}
+
+.a_l_envers{
+    transform: scaleX(-1);
+}
+
+.texte-ombre{
+    text-shadow: 2px 2px 5px var(--couleur-ombre, black);
+}
+
+.texte-lumiere{
+    text-shadow: 2px 2px 5px var(--couleur-lumiere, white);
+}
+
+
+.video-iframe {
+    float: right;          
+    width: 550px;         
+    height: 300px; 
+    margin-right: 10px;  
+    margin-top: 50px;  
+}
+
+.classique{
+    background-color: #6a9206;
+    background-size: cover;
+    border: 20px solid transparent;
+    border-color:#91cc01;
+}
+
+.anarchie{
+    background-color:#ba5a00;
+    background-size: cover;
+    border: 20px solid transparent;
+    border-color: #f97800;
+}
+
+.challenge{
+    background-color: #861745;
+    background-size: cover;
+    border: 20px solid transparent;
+    border-color: #f02d7d;
+}
+
+.salmon_run{
+    background-color: #065006;
+    background-size: cover;
+    border: 20px solid transparent;
+    border-color: #ff5b00;
+}
+
+.logo_classique{
+    width: 150px;
+    height: auto;
+    margin-right: 60px;
+    margin-top: 10px;
+    justify-content: flex-start;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.carte-conteneur{
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: auto;
+}
+
+.image_carte{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.bouton_taille{
+    width:20vw;
+    height: auto;
+}
+
+.square{
+    width: 14vw;
+    height: auto;
+}
+
+.bouton{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.texte_magasin{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 20px;
+    background-color: black;
+    border: 15px solid black;
+    border-radius: 20px;
+}
+
+.nom_magasin{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 30px;
+
+}
+
+.bouton:hover{
+    transform: translate(-50%,-50%) scale(1.2);
+}
+
+.petit_texte{
+    font-size: 20px;
+}
+
+.black{
+    color: black;
+}
+
+.classique_sombre{
+    background-color: #91cc01;
+    border-color:#6a9206;
+}
+
+.anarchie_sombre{
+    background-color: #f97800 ;
+    border-color:#ba5a00;
+}
+
+.challenge_sombre{
+    background-color:#f02d7d;
+    border-color:#861745;
+}
+
+.salmon_run_sombre{
+    background-color: #ff5b00;
+    border-color:#065006;
+}
+
+.fond_clair{
+    background: url('Image/fond_encre_clair.jpg');
+    background-size: cover;
+}
+
+.fond_clair_mode{
+    background: linear-gradient(rgba(160, 157, 157, 0.616), rgba(255, 255, 255, 0.582)), url('Image/Fond_sticker.jpg');
+    background-size: cover;
+}
+
+.fond_clair_histoire{
+    background: url('Image/Alterna.jpg');
+    background-size: cover;
+}
+
+.texte_magasin_clair{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 20px;
+    background-color: wheat;
+    border: 15px solid wheat;
+    border-radius: 20px;
+}
+
+.attaque { 
+    animation: attaque 0.5s ease; 
+}
+.attaque_vers_la_gauche { 
+    animation: attaque_vers_la_gauche 0.5s ease; 
+}
+.degats  { 
+    animation: degats 0.5s ease; 
+}
+.rate    { 
+    animation: rate 0.6s ease; 
+}
+
+.ouvrir {
+      margin: 16px;
+      padding: 10px 16px;
+      cursor: pointer;
+}
+
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1003;
+    width: 260px;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    background: #222;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform .4s ease, visibility .4s;
+}
+
+.menu_clair {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1002;
+    width: 260px;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    background: #dadada;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform .4s ease, visibility .4s;
+}
+
+.menu.actif {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    transition: background .2s;
+}
+
+.menu_clair a {
+    color: black;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    transition: background .2s;
+}
+
+.menu a:hover { 
+    background: #444; 
+}
+
+.menu_clair a:hover { 
+    background: #c5c5c5; 
+}
+
+.bouton_accueil{
+    position:fixed;
+    left: 40px;
+    top: 20px;
+    z-index: 1001;
+    font-family: "Splatoon3";
+    background: none;
+    border: none;
+    cursor:pointer;
+    color:white;
+
+}
+
+.bouton_accueil_clair{
+    position:fixed;
+    left: 40px;
+    top: 20px;
+    font-family: "Splatoon3";
+    background: none;
+    border: none;
+    cursor:pointer;
+    color:black;
+
+}
+
+.fermer {
+    align-self: flex-end;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.fermer_clair {
+    align-self: flex-end;
+    background: none;
+    border: none;
+    color: black;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@keyframes attaque {
+    50% { transform: translateX(700px) scale(1.15); }
+}
+
+@keyframes attaque_vers_la_gauche {
+    50% { transform: translateX(-700px) scale(1.15); }
+}
+
+@keyframes degats {
+    20%, 60% { transform: translateX(-12px); filter: brightness(0.6); }
+    40%, 80% { transform: translateX(12px); }
+}
+
+@keyframes rate {
+    50% { transform: rotate(360deg); opacity: 0.5; }
+}
+
+@font-face {
+    font-family: "Splatoon3";
+    src: url("Fonts/BlitzMain.otf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Splatoon3_gras";
+    src: url("Fonts/BlitzBold.otf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Splatoon3_K";
+    src: url("Fonts/AsiaKCUBE-R.ttf") format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@keyframes defilement-haut{
+    from{
+        background-position-y:0;
+    }
+    to{
+        background-position-y: -490px;
+    }
+}
+
+@keyframes defilement-bas{
+    from{
+        background-position-y:0;
+    }
+    to{
+        background-position-y: 490px;
+    }
+}
